@@ -6,7 +6,6 @@ A Python analysis of Big Five personality data, testing whether people who score
 - **Full report:** [Mini Project Example.pdf](Mini%20Project%20Example.pdf)
 - **Code:** [Using Python.ipynb](Using%20Python.ipynb)
 
-## Summary
 
 ## Summary
 
