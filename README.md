@@ -89,5 +89,5 @@ Python · pandas · SciPy · matplotlib · Google Colab
 ## Author
 
 **Yuliia Novosilska**, Santa Monica College
-Contact: [your email]
-Contact: [your email]
+
+Email: novosilska_yuliia01@student.smc.edu
