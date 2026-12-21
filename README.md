@@ -1,15 +1,16 @@
-# yuliianovosilska.reserchproject.resume
+
 # Is Extraversion Related to Emotional Stability?
 
 A Python analysis of Big Five personality data, testing whether people who score higher in Extraversion also score higher in Emotional Stability.
 
-**Full report:** [Mini Project Example.pdf](MiniProjectExample.pdf)
-**Code:** [Using Python.ipynb](UsingPython.ipynb)
+- **Full report:** [Mini Project Example.pdf](Mini%20Project%20Example.pdf)
+- **Code:** [Using Python.ipynb](Using%20Python.ipynb)
 
 ## Summary
 
-Using a random sample of 300 respondents from a large public dataset, I tested the relationship between Extraversion and Emotional Stability with a Pearson correlation: *r*(298) = [R], 95% CI [[CI_LOW], [CI_HIGH]], *p* [P_VALUE]. [One sentence on what this means, e.g. "The relationship is statistically significant but small to moderate."] A correlation does not show that one trait causes the other.
+## Summary
 
+Using a random sample of 300 respondents from a large public dataset, this project tests whether higher Extraversion is associated with higher Emotional Stability, using a Pearson correlation. See the full report for results.
 ## Research Question and Hypotheses
 
 - **Question:** Do people who score higher in Extraversion also tend to score higher in Emotional Stability?
