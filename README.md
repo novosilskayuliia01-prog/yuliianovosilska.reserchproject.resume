@@ -47,8 +47,7 @@ Previous studies disagree (some report a weak negative link, others a positive o
 
 Pearson correlation: **r(298) = .296, 95% CI [.190, .396], p < .001**. H0 was rejected and H1 was supported.
 
-![Scatterplot of Extraversion and Emotional Stability](figure1.png)
-
+![Scatterplot of Extraversion and Emotional Stability](<figure1 (1).png>)
 ![Distributions of Extraversion and Emotional Stability scores](figure2.png)
 
 ## Limitations
