@@ -9,7 +9,7 @@ A Python analysis of Big Five personality data, testing whether people who score
 
 ## Summary
 
-Using a random sample of 300 respondents from a large public dataset, this project tests whether higher Extraversion is associated with higher Emotional Stability, using a Pearson correlation. See the full report for results.
+Using a random sample of 300 respondents from a large public dataset, I found a **positive correlation** between Extraversion and Emotional Stability: *r*(298) = .296, 95% CI [.190, .396], *p* < .001. The relationship is statistically significant but not strong, and it does not show that one trait causes the other.
 ## Research Question and Hypotheses
 
 - **Question:** Do people who score higher in Extraversion also tend to score higher in Emotional Stability?
@@ -57,10 +57,8 @@ Pearson correlation: **r(298) = .296, 95% CI [.190, .396], p < .001**. H0 was re
 - Only one random sample of 300 was used, and a different sample could give slightly different results
 
 ## Next Steps
-
-- Repeat the analysis with many random samples (or bootstrapping) to check how stable the result is
-- Test whether age, gender, or country changes the relationship
-- Explore how self-image and negative self-talk relate to Emotional Stability over time
+- Explore how age, environment and life experiences are connected to Extraversion and Emotional Stability
+- Look at how self-image and negative self-talk might affect Emotional Stability over time, and whether Extraversion plays a role in this relationship
 
 ## How to Run
 
