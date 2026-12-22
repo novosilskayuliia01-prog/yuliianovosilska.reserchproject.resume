@@ -42,10 +42,10 @@ Previous studies disagree (some report a weak negative link, others a positive o
 
 | Trait | Mean | SD | Min | Max |
 |---|---|---|---|---|
-| Extraversion | [M] | [SD] | [MIN] | [MAX] |
-| Emotional Stability | [M] | [SD] | [MIN] | [MAX] |
+| Extraversion | 2.91 | 0.92 | 1.00 | 5.00 |
+| Emotional Stability | 2.89 | 0.84 | 1.00 | 4.90 |
 
-Pearson correlation: **r(298) = [R], 95% CI [[CI_LOW], [CI_HIGH]], p [P_VALUE]**. [H0 was rejected and H1 was supported / H0 was not rejected.]
+Pearson correlation: **r(298) = .296, 95% CI [.190, .396], p < .001**. H0 was rejected and H1 was supported.
 
 ![Scatterplot of Extraversion and Emotional Stability](figure1.png)
 
